@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-03T18:25:33.661842Z",
- "source_latest_utc": "2026-12-03T10:32:05.636285Z",
+ "generated_utc": "2026-12-06T07:08:03.186472Z",
+ "source_latest_utc": "2026-12-05T17:17:00.934436Z",
  "stale_after_hours": 24,
  "warn_after_hours": 36,
  "status_badge": "Fresh-forward paper validation",
@@ -40,21 +40,21 @@
    },
    "ablation_note": "Removing the cross-venue channel leaves this rule completely unchanged, which is what distinguishes it from the active candidates.",
    "forward": {
-    "cum_pnl_usd": -24.31,
-    "resolved_trades": 1021,
+    "cum_pnl_usd": -20.22,
+    "resolved_trades": 1114,
     "contracts_per_entry": 10,
-    "avg_capital_deployed_usd": 9.5,
+    "avg_capital_deployed_usd": 9.41,
     "avg_net_per_trade_usd": -0.02,
-    "net_per_100_deployed": -0.25,
-    "sharpe_ann": -0.78,
+    "net_per_100_deployed": -0.19,
+    "sharpe_ann": -0.58,
     "sharpe_min_days": 5,
     "max_drawdown_usd": -99.66,
-    "days_live": 89.1,
+    "days_live": 91.6,
     "inception_utc": "2026-09-05T16:55:12.686390Z",
-    "latest_update_utc": "2026-12-03T10:17:02.137135Z",
-    "positive_day_pct": 71.4,
-    "avg_entry_price": 0.947,
-    "avg_fee_usd": 0.038,
+    "latest_update_utc": "2026-12-05T17:02:03.750681Z",
+    "positive_day_pct": 72.1,
+    "avg_entry_price": 0.936,
+    "avg_fee_usd": 0.043,
     "daily_series": [
      {
       "date": "2026-09-05",
@@ -556,9 +556,21 @@
      },
      {
       "date": "2026-12-03",
-      "daily_pnl": -7.95,
-      "cum_pnl": -24.31,
-      "drawdown": -82.0
+      "daily_pnl": -25.44,
+      "cum_pnl": -41.8,
+      "drawdown": -99.49
+     },
+     {
+      "date": "2026-12-04",
+      "daily_pnl": 5.46,
+      "cum_pnl": -36.34,
+      "drawdown": -94.03
+     },
+     {
+      "date": "2026-12-05",
+      "daily_pnl": 16.12,
+      "cum_pnl": -20.22,
+      "drawdown": -77.91
      }
     ],
     "state": "live"
@@ -589,21 +601,21 @@
    },
    "ablation_note": "Removing the cross-venue channel leaves this rule completely unchanged, which is what distinguishes it from the active candidates.",
    "forward": {
-    "cum_pnl_usd": -348.61,
-    "resolved_trades": 4047,
+    "cum_pnl_usd": -409.4,
+    "resolved_trades": 4166,
     "contracts_per_entry": 10,
-    "avg_capital_deployed_usd": 8.46,
-    "avg_net_per_trade_usd": -0.09,
-    "net_per_100_deployed": -1.02,
-    "sharpe_ann": -3.17,
+    "avg_capital_deployed_usd": 8.44,
+    "avg_net_per_trade_usd": -0.1,
+    "net_per_100_deployed": -1.16,
+    "sharpe_ann": -3.61,
     "sharpe_min_days": 5,
-    "max_drawdown_usd": -441.78,
-    "days_live": 89.1,
+    "max_drawdown_usd": -502.57,
+    "days_live": 91.7,
     "inception_utc": "2026-09-05T14:54:51.962184Z",
-    "latest_update_utc": "2026-12-03T10:32:05.636285Z",
-    "positive_day_pct": 50.0,
-    "avg_entry_price": 0.836,
-    "avg_fee_usd": 0.092,
+    "latest_update_utc": "2026-12-05T17:17:00.934436Z",
+    "positive_day_pct": 48.9,
+    "avg_entry_price": 0.835,
+    "avg_fee_usd": 0.093,
     "daily_series": [
      {
       "date": "2026-09-05",
@@ -1141,9 +1153,21 @@
      },
      {
       "date": "2026-12-03",
-      "daily_pnl": -47.85,
-      "cum_pnl": -348.61,
-      "drawdown": -441.78
+      "daily_pnl": -51.75,
+      "cum_pnl": -352.51,
+      "drawdown": -445.68
+     },
+     {
+      "date": "2026-12-04",
+      "daily_pnl": -14.0,
+      "cum_pnl": -366.51,
+      "drawdown": -459.68
+     },
+     {
+      "date": "2026-12-05",
+      "daily_pnl": -42.89,
+      "cum_pnl": -409.4,
+      "drawdown": -502.57
      }
     ],
     "state": "live"
@@ -1178,21 +1202,21 @@
    },
    "ablation_note": "Fresh-forward paper validation. The broader BTC search remains globally non-significant; this rule is being monitored prospectively.",
    "forward": {
-    "cum_pnl_usd": -438.9,
-    "resolved_trades": 2000,
+    "cum_pnl_usd": -471.79,
+    "resolved_trades": 2058,
     "contracts_per_entry": 10,
-    "avg_capital_deployed_usd": 5.99,
-    "avg_net_per_trade_usd": -0.22,
-    "net_per_100_deployed": -3.66,
-    "sharpe_ann": -4.15,
+    "avg_capital_deployed_usd": 5.89,
+    "avg_net_per_trade_usd": -0.23,
+    "net_per_100_deployed": -3.89,
+    "sharpe_ann": -4.37,
     "sharpe_min_days": 5,
-    "max_drawdown_usd": -556.09,
-    "days_live": 119.0,
+    "max_drawdown_usd": -559.96,
+    "days_live": 121.5,
     "inception_utc": "2026-08-06T18:16:50.061989Z",
-    "latest_update_utc": "2026-12-03T10:32:03.435605Z",
-    "positive_day_pct": 37.5,
-    "avg_entry_price": 0.587,
-    "avg_fee_usd": 0.123,
+    "latest_update_utc": "2026-12-05T15:17:00.635479Z",
+    "positive_day_pct": 37.7,
+    "avg_entry_price": 0.577,
+    "avg_fee_usd": 0.122,
     "daily_series": [
      {
       "date": "2026-08-06",
@@ -1910,9 +1934,21 @@
      },
      {
       "date": "2026-12-03",
-      "daily_pnl": -4.15,
-      "cum_pnl": -438.9,
-      "drawdown": -527.07
+      "daily_pnl": 2.83,
+      "cum_pnl": -431.92,
+      "drawdown": -520.09
+     },
+     {
+      "date": "2026-12-04",
+      "daily_pnl": -33.71,
+      "cum_pnl": -465.63,
+      "drawdown": -553.8
+     },
+     {
+      "date": "2026-12-05",
+      "daily_pnl": -6.16,
+      "cum_pnl": -471.79,
+      "drawdown": -559.96
      }
     ],
     "state": "live"
