@@ -2,9 +2,9 @@
  "contract_version": 1,
  "source_root": "public_site",
  "file_count": 9,
- "total_bytes": 509326,
- "bundle_sha256": "694f5dae1dcddcbcff0f03adb8a11bfc2159f7a5895ed1cd3da597c5ee0d4529",
- "content_sha256": "089dd849f5f9e038d196c28cafd11ed867f2ed90e54783a3d3589a778a06ec46",
+ "total_bytes": 509324,
+ "bundle_sha256": "98436c6fee937f253ebca34b0f3360dd9a3242512656522e8b5b78d0a4f690e5",
+ "content_sha256": "1b08401b76c04a2cf4510366a0f5557447d5a5d5bbf0813eea4d254178c5afeb",
  "sanitizer_passed": true,
  "allowlist_entries_without_files": [
   "hf_forward_v1/candidate_xvfv_cheap_yes_hf_v0.html"
@@ -49,8 +49,8 @@
   {
    "path": "hf_forward_v1_data.json",
    "source": "hf_forward_v1/hf_forward_v1_data.json",
-   "bytes": 45917,
-   "sha256": "d75a445331ead6dfae0f2f076f321b8e2b9c65ba457bf21a5bc0e0207fb92361"
+   "bytes": 45915,
+   "sha256": "44c4715986a2be965776d8506cbd2ac31688f5faaa5e9caa55e33354e3116143"
   },
   {
    "path": "index.html",
