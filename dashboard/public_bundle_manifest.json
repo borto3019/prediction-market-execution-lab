@@ -1,68 +1,12 @@
 {
- "contract_version": 1,
- "source_root": "public_site",
- "file_count": 9,
- "total_bytes": 509686,
- "bundle_sha256": "1db051d0641777447d446e3492d0d9cb218fbd148970c672ddaf19936b592b0a",
- "content_sha256": "f1ac755fe0a64c6212c4c8385b6b928702b1922a9e611453a0cc8503571e9e1f",
- "sanitizer_passed": true,
- "allowlist_entries_without_files": [
-  "hf_forward_v1/candidate_xvfv_cheap_yes_hf_v0.html"
- ],
+ "note": "Dashboard paused by owner 2026-12-17; previous bundle at tag public-dashboard-archive-20261217",
+ "bundle_sha256": "paused-6d98c7a19e862a7f7d49d50021b623633b0f2d2e07cd98bc45dd38a8fcdbb009",
  "files": [
   {
-   "path": "assets/apple-touch-icon.png",
-   "source": "assets/apple-touch-icon.png",
-   "bytes": 21379,
-   "sha256": "d0c4ded5757e89c97bdd2726154267ee8bf189f30b03c518bd60b6b2d754b757"
-  },
-  {
-   "path": "assets/favicon.png",
-   "source": "assets/favicon.png",
-   "bytes": 2739,
-   "sha256": "4e53730cde427adacf649cd2eebcdabaf106f36db1229f7db9619c1631958015"
-  },
-  {
-   "path": "assets/logo_WSS2.png",
-   "source": "assets/logo_WSS2.png",
-   "bytes": 180129,
-   "sha256": "f4a9fa6e9401d419fa073ac3c9c712f318a6afd500a5c3ed45ef471ce94fd8eb"
-  },
-  {
-   "path": "assets/wss2-og.png",
-   "source": "assets/wss2-og.png",
-   "bytes": 230710,
-   "sha256": "88f16a42368d10d5f2a29e4e63e326a2ae6b1135fd805bd77991c10f93d6df49"
-  },
-  {
-   "path": "candidate.js",
-   "source": "hf_forward_v1/candidate.js",
-   "bytes": 6982,
-   "sha256": "3015f8d80111fdd5084dd125a9b8cc65a769140b7712c3b2a3a57eb6612c383a"
-  },
-  {
-   "path": "candidate_hfw014_rpq_btc_v0.html",
-   "source": "hf_forward_v1/candidate_hfw014_rpq_btc_v0.html",
-   "bytes": 1527,
-   "sha256": "98adcaad046befba386b879a5c7c12b56f3f3e4ece89d38a08b04b139dc7765e"
-  },
-  {
-   "path": "hf_forward_v1_data.json",
-   "source": "hf_forward_v1/hf_forward_v1_data.json",
-   "bytes": 46277,
-   "sha256": "5c1c9b8f370b5f550880f5734fff58be45394f51c660cd9e068e198e4fe8095b"
-  },
-  {
    "path": "index.html",
-   "source": "hf_forward_v1/index.html",
-   "bytes": 14354,
-   "sha256": "5cebcf25e73d918dbd0874c3dc96eaebf18bc2c4810d86ca4884412e24f1f7b0"
-  },
-  {
-   "path": "style.css",
-   "source": "hf_forward_v1/style.css",
-   "bytes": 5589,
-   "sha256": "8d1b02da48d427b6dea2b1bfe0f52120b360da79c597f3a99d57dcdacdd5f327"
+   "bytes": 728,
+   "sha256": "6d98c7a19e862a7f7d49d50021b623633b0f2d2e07cd98bc45dd38a8fcdbb009"
   }
- ]
+ ],
+ "total_bytes": 728
 }
